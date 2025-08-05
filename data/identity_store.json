@@ -1,0 +1,92 @@
+{
+  "_metadata": {
+    "last_person_index": 4,
+    "unlinked_pii_counters": {
+      "PHONE_NUMBERS": 1,
+      "PHYSICAL_ADDRESSES": 1,
+      "PHONES": 1,
+      "EMAILS": 1
+    }
+  },
+  "persons": {
+    "PERSON_0": {
+      "names": {
+        "[PERSON_0_NAMES_0]": "Jonathan Tan",
+        "[PERSON_0_NAMES_1]": "Jon Tan"
+      },
+      "identifiers": {
+        "[PERSON_0_IDENTIFIERS_0]": "S9012345A"
+      },
+      "dates_of_births": {
+        "[PERSON_0_DATES_OF_BIRTH_0]": "1990-05-20"
+      },
+      "emails": {
+        "[PERSON_0_EMAILS_0]": "jon.tan.1990@workplace.sg"
+      },
+      "phones": {
+        "[PERSON_0_PHONES_0]": "+65 8888 7777",
+        "[PERSON_0_PHONES_1]": "8765 4321"
+      }
+    },
+    "PERSON_1": {
+      "names": {
+        "[PERSON_1_NAMES_0]": "Priya Sharma"
+      },
+      "emails": {
+        "[PERSON_1_EMAILS_0]": "priya.s@workplace.sg"
+      },
+      "social_security_numbers": {
+        "[PERSON_1_SOCIAL_SECURITY_NUMBERS_0]": "111-00-2222"
+      },
+      "physical_addresses": {
+        "[PERSON_1_PHYSICAL_ADDRESSES_0]": "7A Maxwell Road, Singapore 069111"
+      }
+    },
+    "PERSON_2": {
+      "names": {
+        "[PERSON_2_NAMES_0]": "Evelyn Tan",
+        "[PERSON_2_NAMES_1]": "Evielyn Tan",
+        "[PERSON_2_NAMES_2]": "E. Tan"
+      },
+      "dates_of_births": {
+        "[PERSON_2_DATES_OF_BIRTH_0]": "August 1, 2025"
+      },
+      "phones": {
+        "[PERSON_2_PHONES_0]": "83228266"
+      },
+      "emails": {
+        "[PERSON_2_EMAILS_0]": "e.tan.consulting@personal.sg"
+      }
+    },
+    "PERSON_3": {
+      "emails": {
+        "[PERSON_3_EMAILS_0]": "david.chen@clientcorp.com"
+      },
+      "identifiers": {
+        "[PERSON_3_IDENTIFIERS_0]": "S9555123A"
+      }
+    },
+    "PERSON_4": {
+      "names": {
+        "[PERSON_4_NAMES_0]": "David Chen"
+      },
+      "phones": {
+        "[PERSON_4_PHONES_0]": "9111 2222"
+      }
+    }
+  },
+  "unlinked_pii": {
+    "phone_numbers": {
+      "[UNMATCHED_PHONE_NUMBERS_0]": "212-555-0199"
+    },
+    "physical_addresses": {
+      "[UNMATCHED_PHYSICAL_ADDRESSES_0]": "1 Raffles Place, Singapore 048616"
+    },
+    "phones": {
+      "[UNMATCHED_PHONES_0]": "6555 4321"
+    },
+    "emails": {
+      "[UNMATCHED_EMAILS_0]": "accounts@genericorp.com"
+    }
+  }
+}
